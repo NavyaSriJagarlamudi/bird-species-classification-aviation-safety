@@ -1,0 +1,35 @@
+
+cff-version: 1.2.0
+message: "If you use this dataset, please cite our associated research paper."
+title: "Bird Species Classification for Aviation Safety Dataset"
+type: dataset
+authors:
+  - family-names: Jagarlamudi
+    given-names: Navya Sri
+    affiliation: Kent State University
+  - family-names: Dhaher
+    given-names: Amina
+    affiliation: Kent State University
+  - family-names: Shihab
+    given-names: Syed Arbab Mohd
+    affiliation: Kent State University
+  - family-names: Del Rosario
+    given-names: Rubén
+    affiliation: Kent State University
+repository-code: "https://github.com/NavyaSriJagarlamudi/bird-species-classification-aviation-safety"
+preferred-citation:
+  type: unpublished
+  title: "Deep Learning for Classifying Distant Bird Species and Assessment of Camera-to-Bird Range Threshold for Aviation Safety"
+  authors:
+    - family-names: Jagarlamudi
+      given-names: Navya Sri
+    - family-names: Dhaher
+      given-names: Amina
+    - family-names: Shihab
+      given-names: Syed Arbab Mohd
+    - family-names: Del Rosario
+      given-names: Rubén
+  year: 2026
+  month: 12
+  doi: "10.13140/RG.2.2.23744.57608"
+  url: "https://doi.org/10.13140/RG.2.2.23744.57608"
