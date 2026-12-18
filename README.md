@@ -127,15 +127,24 @@ See [LICENSE-DATASET](LICENSE-DATASET) for the complete license terms.
 
 Third-party materials, if any, remain subject to their respective rights and licenses.
 
+
 ## Citation
 
-If you use this dataset or research methodology in your academic work, please provide appropriate attribution and cite the associated research manuscript.
+If you use this dataset in your research, academic publications,
+or machine learning experiments, please cite our associated
+research paper and provide appropriate attribution.
 
-Jagarlamudi, N. S., Dhaher, A., Shihab, S. A. M., and Del Rosario, R.
+Jagarlamudi, N. S., Dhaher, A., Shihab, S. A. M.,
+and Del Rosario, R. (2026).
 
-"Deep Learning for Classifying Distant Bird Species and Assessment of Camera-to-Bird Range Threshold for Aviation Safety."
+*Deep Learning for Classifying Distant Bird Species and
+Assessment of Camera-to-Bird Range Threshold for Aviation Safety.*
 
-Publication identifiers and links will be added when available.
+ResearchGate Preprint.
+
+- [ResearchGate Publication](https://www.researchgate.net/publication/419361810_Deep_Learning_for_Classifying_Distant_Bird_Species_and_Assessment_of_Camera-to-Bird_Range_Threshold_for_Aviation_Safety)
+- [DOI: 10.13140/RG.2.2.23744.57608](https://doi.org/10.13140/RG.2.2.23744.57608)
+
 
 ## Acknowledgments
 
